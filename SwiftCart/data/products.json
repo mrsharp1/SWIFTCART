@@ -1,0 +1,50 @@
+[
+  {
+    "id": 101,
+    "name": "Swift Stealth Pro Wireless Headphones",
+    "category": "Electronics",
+    "price": 85000,
+    "currency": "NGN",
+    "stock": 15,
+    "description": "High-fidelity wireless headphones with active noise cancellation and 40-hour battery life.",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=1000&auto=format&fit=crop",
+    "status": "active",
+    "created_at": "2024-02-18T03:30:00Z"
+  },
+  {
+    "id": 102,
+    "name": "Oceanic Aqua Smartwatch",
+    "category": "Wearables",
+    "price": 45000,
+    "currency": "NGN",
+    "stock": 25,
+    "description": "Premium waterproof smartwatch with heart rate monitoring, GPS, and multiple sport modes.",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=1000&auto=format&fit=crop",
+    "status": "active",
+    "created_at": "2024-02-18T03:30:00Z"
+  },
+  {
+    "id": 103,
+    "name": "Lumina Ceramic French Press",
+    "category": "Home & Kitchen",
+    "price": 12500,
+    "currency": "NGN",
+    "stock": 50,
+    "description": "Elegant ceramic french press for the perfect morning brew. Durable and heat-retentive.",
+    "image": "https://images.unsplash.com/photo-1545665225-b23b99e4d45e?q=80&w=1000&auto=format&fit=crop",
+    "status": "active",
+    "created_at": "2024-02-18T03:30:00Z"
+  },
+  {
+    "id": 104,
+    "name": "Nova Ergonomic Office Chair",
+    "category": "Furniture",
+    "price": 120000,
+    "currency": "NGN",
+    "stock": 10,
+    "description": "Breathable mesh back with adjustable lumbar support and 3D armrests for maximum comfort.",
+    "image": "https://images.unsplash.com/photo-1580480055273-228ff5388ef8?q=80&w=1000&auto=format&fit=crop",
+    "status": "active",
+    "created_at": "2024-02-18T03:30:00Z"
+  }
+]
